@@ -1,2 +1,2 @@
-scoreboard objectives setdisplay sidebar playtime.hours
-scoreboard players set * playtime.init 0
+scoreboard players set * playtime.reset 0
+scoreboard objectives setdisplay sidebar

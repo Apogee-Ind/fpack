@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:floor_div",
+    "left": {
+        "type": "minecraft:score",
+        "target": {
+            "type": "minecraft:context",
+            "target": "this"
+        },
+        "score": "playtime.seconds"
+    },
+    "right": 3600
+}
