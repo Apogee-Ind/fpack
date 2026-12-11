@@ -1,0 +1,1 @@
+$schedule $(function) $(interval)$(unit)

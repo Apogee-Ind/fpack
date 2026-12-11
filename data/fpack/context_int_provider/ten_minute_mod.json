@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:mod",
+    "left": {
+        "type": "minecraft:score",
+        "score": "playtime.seconds",
+        "target": "this"
+    },
+    "right": 1200
+}
