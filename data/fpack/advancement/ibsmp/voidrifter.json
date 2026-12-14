@@ -1,0 +1,20 @@
+{
+    "criteria": {
+        "fourteen_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "display": {
+        "description": "Reach 14 hours of playtime and be promoted to Voidrifter",
+        "icon": {
+            "id": "minecraft:structure_void",
+            "count": 1
+        },
+        "title": "Voidrifter",
+        "announce_to_chat": false,
+        "frame": "task",
+        "hidden": false,
+        "show_toast": true
+    },
+    "parent": "fpack:ibsmp/frostwalker"
+}

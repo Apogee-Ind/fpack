@@ -1,0 +1,27 @@
+{
+    "criteria": {
+        "end_2_to_end_1": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "fpack:end_2",
+                "to": "minecraft:the_end"
+            }
+        }
+    },
+    "display": {
+        "description": "Complete Orientation",
+        "icon": {
+            "id": "minecraft:compass",
+            "count": 1
+        },
+        "title": "Oriented",
+        "announce_to_chat": true,
+        "hidden": false,
+        "show_toast": true,
+        "frame": "task"
+    },
+    "parent": "fpack:ibsmp/visit_end2",
+    "rewards": {
+        "experience": 25
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "criteria": {
+        "visit_skyrim": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 1
+                    }
+                }
+            }
+        },
+        "visit_cyberspace": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 2
+                    }
+                }
+            }
+        },
+        "visit_earthflax": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 3
+                    }
+                }
+            }
+        },
+        "visit_eastreach": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 4
+                    }
+                }
+            }
+        },
+        "visit_spawn": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 5
+                    }
+                }
+            }
+        },
+        "visit_flower_road": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 6
+                    }
+                }
+            }
+        },
+        "visit_magenta_stronghold": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 7
+                    }
+                }
+            }
+        },
+        "visit_lime_stronghold": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:the_end",
+                "to": "minecraft:overworld",
+                "player": {
+                    "type": "entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dim.last_visited": 8
+                    }
+                }
+            }
+        }
+    },
+    "display": {
+        "description": "Visit all End Hub connections",
+        "icon": {
+            "id": "minecraft:light_weighted_pressure_plate",
+            "count": 1
+        },
+        "title": "Fast Traveler",
+        "announce_to_chat": true,
+        "hidden": false,
+        "show_toast": true,
+        "frame": "task" 
+    },
+    "parent": "fpack:ibsmp/oriented",
+    "rewards": {
+        "experience": 25
+    }
+}

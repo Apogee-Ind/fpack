@@ -1,0 +1,23 @@
+{
+    "criteria": {
+        "seven_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "display": {
+        "description": "Reach 100 hours of playtime in a single month",
+        "icon": {
+            "id": "minecraft:short_grass",
+            "count": 1
+        },
+        "title": "You Should Take a Break",
+        "announce_to_chat": true,
+        "frame": "challenge",
+        "hidden": true,
+        "show_toast": true
+    },
+    "parent": "fpack:ibsmp/oriented",
+    "rewards": {
+        "experience": 500
+    }
+}

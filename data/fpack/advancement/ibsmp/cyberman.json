@@ -1,0 +1,23 @@
+{
+    "criteria": {
+        "seven_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "display": {
+        "description": "Reach 21 hours of playtime and be promoted to Cyberman",
+        "icon": {
+            "id": "minecraft:iron_golem_spawn_egg",
+            "count": 1
+        },
+        "title": "Cyberman",
+        "announce_to_chat": false,
+        "frame": "goal",
+        "hidden": false,
+        "show_toast": true
+    },
+    "parent": "fpack:ibsmp/voidrifter",
+    "rewards": {
+        "experience": 100
+    }
+}

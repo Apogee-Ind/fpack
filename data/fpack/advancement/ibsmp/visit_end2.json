@@ -7,9 +7,10 @@
         "description": "Visit End 2 for the first time",
         "show_toast": true,
         "announce_to_chat": true,
-        "hidden": true
+        "hidden": false,
+        "frame": "task"
     },
-    "parent": "minecraft:end/root",
+    "parent": "fpack:ibsmp/boater",
     "criteria": {
         "entered_end_2": {
             "trigger": "minecraft:changed_dimension",
@@ -18,8 +19,5 @@
                 "to": "fpack:end_2"
             }
         }
-    },
-    "rewards": {
-        "experience": 50
     }
 }

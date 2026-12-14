@@ -1,0 +1,20 @@
+{
+    "criteria": {
+        "seven_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "display": {
+        "description": "Reach 7 hours of playtime and be promoted to Frostwalker",
+        "icon": {
+            "id": "minecraft:ice",
+            "count": 1
+        },
+        "title": "Frostwalker",
+        "announce_to_chat": false,
+        "frame": "task",
+        "hidden": false,
+        "show_toast": true
+    },
+    "parent": "fpack:ibsmp/oriented"
+}
