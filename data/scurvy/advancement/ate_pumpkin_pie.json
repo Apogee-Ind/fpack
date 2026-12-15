@@ -1,6 +1,6 @@
 {
     "criteria": {
-        "ate_baked_potato": {
+        "ate_pumpkin_pie": {
             "trigger": "minecraft:consume_item",
             "conditions": {
                 "item": {

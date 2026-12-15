@@ -1,6 +1,6 @@
 {
     "criteria": {
-        "ate_baked_potato": {
+        "ate_cookie": {
             "trigger": "minecraft:consume_item",
             "conditions": {
                 "item": {

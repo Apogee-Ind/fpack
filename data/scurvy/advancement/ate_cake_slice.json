@@ -1,10 +1,15 @@
 {
     "criteria": {
-        "ate_baked_potato": {
-            "trigger": "minecraft:consume_item",
+        "ate_cake_slice": {
+            "trigger": "minecraft:default_block_use",
             "conditions": {
-                "item": {
-                    "items": "minecraft:cake"
+                "location": {
+                    "type": "minecraft:location_check",
+                    "predicate": {
+                        "block": {
+                            "blocks": "minecraft:cake"
+                        }
+                    }
                 },
                 "player": {
                     "type": "minecraft:entity_scores",
