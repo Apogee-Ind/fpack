@@ -1,2 +1,2 @@
 advancement revoke @s only scurvy:ate_carrot
-execute as @s run function scurvy:add_vit_c {amount:3}
+execute as @s if score @s scurvy.vitaminC < #scurvy_max_vitC scurvy.vitaminC run function scurvy:add_vit_c {amount:3}

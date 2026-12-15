@@ -10,7 +10,7 @@
                     "type": "minecraft:entity_scores",
                     "entity": "this",
                     "scores": {
-                        "scurvy.enabled": 1
+                        "fpack.settings.scurvy_enabled": 1
                     }
                 }
             }

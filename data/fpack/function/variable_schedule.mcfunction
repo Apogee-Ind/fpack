@@ -1,1 +1,1 @@
-$schedule $(function) $(interval)$(unit)
+$execute as @s run schedule $(function) $(interval)$(unit)

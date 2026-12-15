@@ -1,2 +1,2 @@
 advancement revoke @s only scurvy:ate_mushroom_stew
-execute as @s run function scurvy:add_vit_c {amount:6}
+execute as @s if score @s scurvy.vitaminC < #scurvy_max_vitC scurvy.vitaminC run function scurvy:add_vit_c {amount:6}

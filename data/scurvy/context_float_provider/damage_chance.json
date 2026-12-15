@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:div",
+            "left": {
+                "type": "minecraft:from_int",
+                "input": {
+                    "type": "minecraft:score",
+                    "score": "scurvy.vitaminC",
+                    "target": "this"
+                }
+            },
+            "right": -150
+        },
+        1.0
+    ]
+}

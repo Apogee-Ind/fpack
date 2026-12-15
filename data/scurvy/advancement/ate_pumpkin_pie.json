@@ -1,0 +1,22 @@
+{
+    "criteria": {
+        "ate_baked_potato": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:pumpkin_pie"
+                },
+                "player": {
+                    "type": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "fpack.settings.scurvy_enabled": 1
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "scurvy:ate_pumpkin_pie"
+    }
+}

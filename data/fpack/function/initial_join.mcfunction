@@ -7,5 +7,6 @@ scoreboard players set @s playtime.seconds 0
 scoreboard players set @s tsd.seconds 0
 scoreboard players set @s scurvy.vitaminC 300
 scoreboard players set @s scurvy.level 20
+scoreboard players set @s scurvy.sugar 0
 execute as @s run function fpack:choose_settings
 advancement grant @s only fpack:ibsmp/boater
