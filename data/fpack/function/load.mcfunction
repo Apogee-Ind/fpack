@@ -1,5 +1,6 @@
 # Overall initialization for first time whitelisting. Set to 0 upon whitelist add. If 0, player will be prompted to choose all settings upon join.
 scoreboard objectives add fpack.init dummy
+scoreboard objectives add fpack.update dummy
 # trigger objectives to change settings
 # whether or not to display to you in chat when a player changes dimensions
 scoreboard objectives add fpack.settings.show_tp_messages trigger
