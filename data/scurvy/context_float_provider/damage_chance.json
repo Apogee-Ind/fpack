@@ -4,15 +4,23 @@
         {
             "type": "minecraft:div",
             "left": {
-                "type": "minecraft:from_int",
-                "input": {
-                    "type": "minecraft:score",
-                    "score": "scurvy.vitaminC",
-                    "target": "this"
-                }
+                "type": "minecraft:pow",
+                "base": {
+                    "type": "minecraft:sub",
+                    "left": {
+                        "type": "minecraft:from_int",
+                        "input": {
+                            "type": "minecraft:score",
+                            "score": "scurvy.vitaminC",
+                            "target": "this"
+                        }
+                    },
+                    "right": 150.0
+                },
+                "exponent": 2.0
             },
-            "right": -167
+            "right": 25000.0
         },
-        1.0
+        0.1
     ]
 }

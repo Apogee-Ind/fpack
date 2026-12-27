@@ -1,0 +1,19 @@
+{
+    "parent": "fpack:ibsmp/survivor_expert",
+    "display": {
+        "description": "Survive 100 hours.",
+        "icon": {
+            "id": "minecraft:diamond_helmet"
+        },
+        "title": "Master Survivor",
+        "announce_to_chat": true,
+        "frame": "goal",
+        "hidden": false,
+        "show_toast": true
+    },
+    "criteria": {
+        "survive_100_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

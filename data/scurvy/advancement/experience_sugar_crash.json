@@ -1,0 +1,19 @@
+{
+    "parent": "husbandry/root",
+    "display": {
+        "description": "Have a sugar crash",
+        "icon": {
+            "id": "minecraft:sweet_berries"
+        },
+        "title": "Sweet Tooth",
+        "announce_to_chat": true,
+        "frame": "task",
+        "hidden": false,
+        "show_toast": true
+    },
+    "criteria": {
+        "experience_scurvy": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

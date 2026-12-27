@@ -5,3 +5,4 @@ execute as @s[scores={fpack.settings.announce_time_survived=1}] if score @s tsd.
 scoreboard players set @s tsd.seconds 0
 scoreboard players set @s[scores={fpack.settings.scurvy_enabled=1}] scurvy.level 20
 scoreboard players set @s[scores={fpack.settings.scurvy_enabled=1}] scurvy.vitaminC 300
+team join afk.afk_team @s

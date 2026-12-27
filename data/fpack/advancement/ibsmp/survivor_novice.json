@@ -1,0 +1,19 @@
+{
+    "parent": "fpack:ibsmp/oriented",
+    "display": {
+        "description": "Survive 10 hours.",
+        "icon": {
+            "id": "minecraft:leather_helmet"
+        },
+        "title": "Novice Survivor",
+        "announce_to_chat": true,
+        "frame": "task",
+        "hidden": false,
+        "show_toast": true
+    },
+    "criteria": {
+        "survive_10_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

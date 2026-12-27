@@ -1,0 +1,19 @@
+{
+    "parent": "fpack:ibsmp/survivor_adept",
+    "display": {
+        "description": "Survive 50 hours.",
+        "icon": {
+            "id": "minecraft:iron_helmet"
+        },
+        "title": "Expert Survivor",
+        "announce_to_chat": true,
+        "frame": "task",
+        "hidden": false,
+        "show_toast": true
+    },
+    "criteria": {
+        "survive_50_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}
