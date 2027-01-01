@@ -3,7 +3,7 @@
     "display": {
         "description": "Have a sugar crash",
         "icon": {
-            "id": "minecraft:sweet_berries"
+            "id": "minecraft:cake"
         },
         "title": "Sweet Tooth",
         "announce_to_chat": true,

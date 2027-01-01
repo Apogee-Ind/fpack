@@ -15,5 +15,8 @@
         "experience_severe_scurvy": {
             "trigger": "minecraft:impossible"
         }
+    },
+    "rewards": {
+        "experience": 50
     }
 }

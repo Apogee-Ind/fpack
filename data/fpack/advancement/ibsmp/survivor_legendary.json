@@ -15,5 +15,8 @@
         "survive_200_hours": {
             "trigger": "minecraft:impossible"
         }
+    },
+    "rewards": {
+        "experience": 200
     }
 }
