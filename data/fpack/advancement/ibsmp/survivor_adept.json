@@ -1,0 +1,19 @@
+{
+    "parent": "fpack:ibsmp/survivor_novice",
+    "display": {
+        "description": "Survive 25 hours.",
+        "icon": {
+            "id": "minecraft:copper_helmet"
+        },
+        "title": "Adept Survivor",
+        "announce_to_chat": true,
+        "frame": "task",
+        "hidden": false,
+        "show_toast": true
+    },
+    "criteria": {
+        "survive_25_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

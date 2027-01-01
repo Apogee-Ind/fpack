@@ -1,0 +1,1 @@
+$execute as @s run schedule $(function) $(interval)$(unit)

@@ -1,0 +1,23 @@
+{
+    "criteria": {
+        "ate_golden_carrot": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:golden_carrot"
+                },
+                "player": {
+                    "type": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "fpack.settings.scurvy_enabled": 1,
+                        "scurvy.vitaminC": {"max": 360}
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "scurvy:ate_golden_carrot"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "parent": "scurvy:experience_scurvy",
+    "display": {
+        "description": "Let scurvy bring you to the brink of death",
+        "icon": {
+            "id": "minecraft:bone"
+        },
+        "title": "Dedicated Carnivore",
+        "announce_to_chat": true,
+        "frame": "goal",
+        "hidden": true,
+        "show_toast": true
+    },
+    "criteria": {
+        "experience_severe_scurvy": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "experience": 50
+    }
+}

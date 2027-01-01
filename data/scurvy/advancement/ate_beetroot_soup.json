@@ -1,0 +1,23 @@
+{
+    "criteria": {
+        "ate_beetroot_soup": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:beetroot_soup"
+                },
+                "player": {
+                    "type": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "fpack.settings.scurvy_enabled": 1,
+                        "scurvy.vitaminC": {"max": 360}
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "scurvy:ate_beetroot_soup"
+    }
+}

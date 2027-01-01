@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:max",
+    "inputs": [
+        {
+            "type": "minecraft:mul",
+            "inputs": [
+                {
+                    "type": "minecraft:score",
+                    "score": "scurvy.vitaminC",
+                    "target": "this"
+                },
+                150
+            ]
+        },
+        1200
+    ]
+}

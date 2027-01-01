@@ -1,0 +1,22 @@
+{
+    "parent": "fpack:ibsmp/survivor_master",
+    "display": {
+        "description": "Survive 200 hours.",
+        "icon": {
+            "id": "minecraft:netherite_helmet"
+        },
+        "title": "Legendary Survivor",
+        "announce_to_chat": true,
+        "frame": "challenge",
+        "hidden": false,
+        "show_toast": true
+    },
+    "criteria": {
+        "survive_200_hours": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "experience": 200
+    }
+}
