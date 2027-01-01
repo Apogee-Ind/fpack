@@ -16,6 +16,12 @@
       "minecraft:max_stack_size": 1,
       "minecraft:lore": [
         {
+          "color":"#5555FF",
+          "text":"Ingredients",
+          "italic": false
+        },
+        {
+          
           "text": "One side is not like the other.",
           "color": "#2c2332"
         }
